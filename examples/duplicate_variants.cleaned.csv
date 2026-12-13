@@ -1,0 +1,11 @@
+Title,URL handle,Description,Vendor,Product category,Type,Tags,Published on online store,Status,SKU,Barcodes,Option1 name,Option1 value,Option2 name,Option2 value,Price,Compare-at price,Charge tax,Inventory tracker,Inventory quantity,Continue selling when out of stock,Weight value (grams),Weight unit for display,Requires shipping,Fulfillment service,Product image URL,Image position,Image alt text,Gift card,SEO title,SEO description
+Field Jacket,field-jacket,"<p>Waxed cotton jacket, sample product.</p>",Adroit Demo Supply,,Outerwear,"jackets, sample",false,draft,FJ-OLV-M,2000000050010,Color,Olive,Size,M,120.00,,true,shopify,5,deny,1200,kg,true,manual,,,,false,Field Jacket,Field Jacket by Adroit Demo Supply (synthetic sample).
+,field-jacket,,,,,,,,FJ-OLV-L,2000000050027,Color,Olive,Size,L,120.00,,true,shopify,5,deny,1200,kg,true,manual,,,,,,
+,field-jacket,,,,,,,,FJ-OLV-M2,2000000050034,Color,Olive,Size,M,120.00,,true,shopify,5,deny,1200,kg,true,manual,,,,,,
+,field-jacket,,,,,,,,FJ-SND-M,2000000050041,Color,Sand,Size,M,120.00,,true,shopify,5,deny,1200,kg,true,manual,,,,,,
+Camp Mug,camp-mug,"<p>Steel camp mug, sample product.</p>",Adroit Demo Supply,,Kitchen,sample,false,draft,CM-001,2000000060019,Title,Default Title,,,12.00,,true,shopify,50,deny,300,kg,true,manual,,,,false,Camp Mug,Camp Mug by Adroit Demo Supply (synthetic sample).
+,field-jacket,,,,,,,,FJ-SND-M2,2000000050058,Colour,Sand,Size,m,120.00,,true,shopify,5,deny,1200,kg,true,manual,,,,,,
+,,,,,,,,,FJ-SND-L,2000000050065,Color,Sand,Size,L,120.00,,true,shopify,5,deny,1200,kg,true,manual,,,,,,
+Camp Mug XL,camp-mug,"<p>Larger steel mug, sample product.</p>",Adroit Demo Supply,,Kitchen,sample,false,draft,CM-002,2000000060026,Title,Default Title,,,15.00,,true,shopify,20,deny,450,kg,true,manual,,,,false,Camp Mug XL,Camp Mug XL by Adroit Demo Supply (synthetic sample).
+,rain shell,,,,,,,,RS-M,2000000070018,Size,M,,,95.00,,true,shopify,4,deny,600,kg,true,manual,,,,,,
+Rain Shell,rain shell,"<p>Packable shell, sample product.</p>",Adroit Demo Supply,,Outerwear,sample,false,draft,RS-L,2000000070025,Size,L,,,95.00,,true,shopify,4,deny,600,kg,true,manual,,,,false,Rain Shell,Rain Shell by Adroit Demo Supply (synthetic sample).

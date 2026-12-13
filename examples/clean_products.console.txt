@@ -1,0 +1,8 @@
+$ python csv_doctor.py samples/clean_products.csv --out examples/clean_products.cleaned.csv --report examples/clean_products.report.md
+CSV Doctor 1.1.0 - clean_products.csv
+Encoding: utf-8 | Template: new | 11 data rows, 4 products
+Errors: 0  Warnings: 0  Info: 1  Safe fixes applied: 0
+Wrote examples\clean_products.cleaned.csv (2,913 bytes, 11 rows)
+Integrity check: passed
+Report: examples\clean_products.report.md
+Exit code: 0

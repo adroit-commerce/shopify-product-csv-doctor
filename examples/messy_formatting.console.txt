@@ -1,0 +1,15 @@
+$ python csv_doctor.py samples/messy_formatting.csv --out examples/messy_formatting.cleaned.csv --report examples/messy_formatting.report.md
+CSV Doctor 1.1.0 - messy_formatting.csv
+Encoding: utf-8 (BOM removed) | Template: new | 5 data rows, 2 products
+Errors: 6  Warnings: 9  Info: 2  Safe fixes applied: 10
+Wrote examples\messy_formatting.cleaned.csv (879 bytes, 5 rows)
+Integrity check: passed
+Report: examples\messy_formatting.report.md
+First errors:
+  row 2 Price [$19.99] PRICE_NOT_NUMERIC
+  row 3 Inventory quantity [4.5] INVENTORY_NOT_INTEGER
+  row 3 Continue selling when out of stock [backorder] INVENTORY_POLICY_INVALID
+  row 3 Price [19,99] PRICE_NOT_NUMERIC
+  row 7 Compare-at price [-5.00] PRICE_NEGATIVE
+  row 7 Price [1,299.00] PRICE_NOT_NUMERIC
+Exit code: 1

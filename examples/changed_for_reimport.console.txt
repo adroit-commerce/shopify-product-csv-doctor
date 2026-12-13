@@ -1,0 +1,20 @@
+$ python csv_doctor.py samples/changed_for_reimport.csv --out examples/changed_for_reimport.cleaned.csv --report examples/changed_for_reimport.report.md --baseline samples/baseline_export.csv
+CSV Doctor 1.1.0 - changed_for_reimport.csv
+Encoding: utf-8 | Template: new | 6 data rows, 3 products
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!  VARIANT ID RISK: 4 existing variant(s)/option(s) change vs the baseline export
+!!  Do NOT import with 'Overwrite products with matching handles' before reading the report.
+!!  Shopify: changing Option1/2/3 values deletes the old variant IDs and creates new ones;
+!!  apps, feeds or links that use the old IDs can break. Test 2-3 products on a dev store first.
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  row 2 [harbor-tee] BASELINE_OPTION_NAME_CHANGED: Option1 name changed from 'Color' (baseline row 2) to 'Colour'. [unverified whether renaming only the option name changes variant IDs; Shopify documen
+  row 2 [harbor-tee] BASELINE_OPTION_VALUES_CHANGED: SKU 'HT-NAV-S': options were 'Navy / S' (baseline row 2), now 'Midnight / S'. Importing with 'Overwrite products with matching handles' deletes this v
+  row 2 [harbor-tee] BASELINE_VARIANT_MISSING: Variant 'Sand / S' (baseline row 4, SKU 'HT-SND-S') is not in the new file with the same option values. New option combinations in this product: 'Sand
+  row 3 [harbor-tee] BASELINE_OPTION_VALUES_CHANGED: SKU 'HT-NAV-M': options were 'Navy / M' (baseline row 3), now 'Midnight / M'. Importing with 'Overwrite products with matching handles' deletes this v
+
+Errors: 0  Warnings: 4  Info: 3  Safe fixes applied: 0
+Wrote examples\changed_for_reimport.cleaned.csv (1,660 bytes, 6 rows)
+Integrity check: passed
+Report: examples\changed_for_reimport.report.md
+Exit code: 1

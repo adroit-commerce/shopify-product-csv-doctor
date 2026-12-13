@@ -1,0 +1,11 @@
+$ python csv_doctor.py samples/mixed_headers.csv --out examples/mixed_headers.cleaned.csv --report examples/mixed_headers.report.md
+CSV Doctor 1.1.0 - mixed_headers.csv
+Encoding: utf-8 | Template: mixed | 2 data rows, 1 products
+Errors: 2  Warnings: 7  Info: 0  Safe fixes applied: 0
+Wrote examples\mixed_headers.cleaned.csv (507 bytes, 2 rows)
+Integrity check: passed
+Report: examples\mixed_headers.report.md
+First errors:
+  row 1 Barcode, Barcodes HEADER_BARCODE_AND_BARCODES
+  row 1 Handle, URL Handle HEADER_DUPLICATE_FIELD
+Exit code: 1

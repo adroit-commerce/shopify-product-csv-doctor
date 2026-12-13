@@ -1,0 +1,11 @@
+$ python csv_doctor.py samples/excel_damaged.csv --out examples/excel_damaged.cleaned.csv --report examples/excel_damaged.report.md
+CSV Doctor 1.1.0 - excel_damaged.csv
+Encoding: utf-8 | Template: new | 7 data rows, 2 products
+Errors: 2  Warnings: 12  Info: 9  Safe fixes applied: 0
+Wrote examples\excel_damaged.cleaned.csv (1,734 bytes, 7 rows)
+Integrity check: passed
+Report: examples\excel_damaged.report.md
+First errors:
+  row 2 Barcodes [8.90123E+11] SCI_NOTATION_ID
+  row 4 SKU [1.00235E+11] SCI_NOTATION_ID
+Exit code: 1

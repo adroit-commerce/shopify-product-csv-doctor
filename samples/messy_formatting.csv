@@ -1,0 +1,9 @@
+﻿Title ,URL handle,Description,Vendor,Product category,Tags,Published on online store,Status,Option1 name,Option1 value,SKU,Barcodes,Price,Compare-at price,Inventory tracker,Inventory quantity,Continue selling when out of stock,Weight unit for display,Product image URL,Image position
+CafÃ© Mug , cafe-mug,"<p>Donâ€™t microwave.</p>
+<p>Sample product.</p>",Adroit Demo Supply,Mugs,“Limited”,yes,Active,Size ,Small ,CM-S,2000000110011,$19.99,24.00,shopify,-3,Deny,kgs,https://example.com/images/cafe-mug.jpg,1
+,cafe-mug,,,,,,,Size,Large,CM-L,2000000110028,"19,99",,shopify,4.5,backorder,kg,,
+,,,,,,,,,,,,,,,,,,,
+,cafe-mug,,,,,,,,,,,,,,,,,www.example.com/images/cafe-mug-side.jpg,2
+,cafe-mug,,,,,,,,,,,,,,,,,https://example.com/images/cafe-mug-top.jpg,3
+Stoneware Bowl,stoneware-bowl,,Adroit Demo Supply,,,false,draft,Title,Default Title,SB-001,2000000110035,"1,299.00",-5.00,shopify,7,deny,kg,,
+

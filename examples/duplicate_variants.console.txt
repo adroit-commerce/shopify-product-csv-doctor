@@ -1,0 +1,16 @@
+$ python csv_doctor.py samples/duplicate_variants.csv --out examples/duplicate_variants.cleaned.csv --report examples/duplicate_variants.report.md
+CSV Doctor 1.1.0 - duplicate_variants.csv
+Encoding: utf-8 | Template: new | 10 data rows, 3 products
+Errors: 7  Warnings: 5  Info: 0  Safe fixes applied: 0
+Wrote examples\duplicate_variants.cleaned.csv (2,207 bytes, 10 rows)
+Integrity check: passed
+Report: examples\duplicate_variants.report.md
+First errors:
+  row 4 Option1/2/3 value [field-jacket] DUPLICATE_VARIANT
+  row 8 URL handle EMPTY_HANDLE
+  row 9 Option1/2/3 value [camp-mug] DUPLICATE_VARIANT
+  row 9 URL handle [camp-mug] HANDLE_TITLE_CONFLICT
+  row 10 Title [rain shell] FIRST_ROW_NO_TITLE
+  row 10 URL handle [rain shell] HANDLE_HAS_SPACES
+  row 11 URL handle [rain shell] HANDLE_HAS_SPACES
+Exit code: 1

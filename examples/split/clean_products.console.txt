@@ -1,0 +1,10 @@
+$ python csv_doctor.py samples/clean_products.csv --out examples/split/clean_products.csv --report examples/split/clean_products.report.md --split --split-max-bytes 1500
+CSV Doctor 1.1.0 - clean_products.csv
+Encoding: utf-8 | Template: new | 11 data rows, 4 products
+Errors: 0  Warnings: 0  Info: 2  Safe fixes applied: 0
+Wrote examples\split\clean_products.part01.csv (1,481 bytes, 5 rows)
+Wrote examples\split\clean_products.part02.csv (938 bytes, 2 rows)
+Wrote examples\split\clean_products.part03.csv (1,366 bytes, 4 rows)
+Integrity check: passed
+Report: examples\split\clean_products.report.md
+Exit code: 0

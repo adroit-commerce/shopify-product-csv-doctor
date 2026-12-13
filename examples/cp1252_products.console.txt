@@ -1,0 +1,8 @@
+$ python csv_doctor.py samples/cp1252_products.csv --out examples/cp1252_products.cleaned.csv --report examples/cp1252_products.report.md
+CSV Doctor 1.1.0 - cp1252_products.csv
+Encoding: cp1252 (fallback) | Template: new | 1 data rows, 1 products
+Errors: 0  Warnings: 1  Info: 0  Safe fixes applied: 4
+Wrote examples\cp1252_products.cleaned.csv (794 bytes, 1 rows)
+Integrity check: passed
+Report: examples\cp1252_products.report.md
+Exit code: 0
